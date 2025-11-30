@@ -205,3 +205,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+/job_search_agent/data/chroma_persistent_storage/56252d73-6c2b-4603-ad8e-8e528a832025/*.bin
+/job_search_agent/data/pdfs/*.pdf
